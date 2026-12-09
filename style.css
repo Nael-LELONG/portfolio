@@ -40,4 +40,8 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:22px;border
 .stat b{display:block;font:800 1.6rem "Sora",sans-serif;color:var(--c);line-height:1.2}
 .stat span{font-size:.92rem;color:var(--muted)}
 .todo{background:#FFF1C2;border-radius:6px;padding:0 6px}
+.lien{align-items:center;gap:14px}
+.lien img{flex-shrink:0}
+body{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;width:100%}
 h2+.sous+h3,.rubrique{margin-top:8px}
